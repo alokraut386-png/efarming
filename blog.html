@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Articles - Bhartiya Krishi Seva</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                <i class="bi bi-tree-fill me-2"></i>Bhartiya Krishi Seva
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="knowledge.html">Knowledge Hub</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="py-5 mt-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold text-success mb-3">Blog & Articles</h1>
+                    <p class="lead text-muted">Latest insights, tips, and news from the world of agriculture</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="py-4 bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="input-group">
+                        <input type="text" class="form-control" id="search-input" placeholder="Search articles...">
+                        <button class="btn btn-success" type="button">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <select class="form-select" id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="farming-tips">Farming Tips</option>
+                        <option value="technology">Technology</option>
+                        <option value="sustainability">Sustainability</option>
+                        <option value="market-news">Market News</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="display-6 fw-bold text-success mb-4">Featured Article</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card blog-card border-0 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                             alt="Featured Article" class="card-img-top" style="height: 400px; object-fit: cover;">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <span class="badge bg-success me-3">Featured</span>
+                                <span class="blog-meta">
+                                    <i class="bi bi-calendar me-1"></i>December 15, 2024
+                                </span>
+                                <span class="blog-meta ms-3">
+                                    <i class="bi bi-person me-1"></i>Dr. Priya Sharma
+                                </span>
+                            </div>
+                            <h3 class="card-title text-success mb-3">The Future of Smart Agriculture: IoT and AI in Farming</h3>
+                            <p class="card-text text-muted mb-4">Explore how Internet of Things (IoT) and Artificial Intelligence are revolutionizing modern agriculture, from precision farming to automated crop monitoring systems that help farmers make data-driven decisions for better yields and sustainable practices.</p>
+                            <a href="#" class="btn btn-success">Read Full Article</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold text-success mb-3">Quick Tips</h5>
+                            <div class="list-group list-group-flush">
+                                <div class="list-group-item border-0 px-0">
+                                    <h6 class="text-success mb-2">Soil Testing</h6>
+                                    <p class="small text-muted mb-0">Test your soil every 2-3 years to maintain optimal nutrient levels.</p>
+                                </div>
+                                <div class="list-group-item border-0 px-0">
+                                    <h6 class="text-success mb-2">Water Conservation</h6>
+                                    <p class="small text-muted mb-0">Use drip irrigation to reduce water usage by up to 50%.</p>
+                                </div>
+                                <div class="list-group-item border-0 px-0">
+                                    <h6 class="text-success mb-2">Crop Rotation</h6>
+                                    <p class="small text-muted mb-0">Rotate crops to prevent soil depletion and pest buildup.</p>
+                                </div>
+                                <div class="list-group-item border-0 px-0">
+                                    <h6 class="text-success mb-2">Organic Matter</h6>
+                                    <p class="small text-muted mb-0">Add compost regularly to improve soil structure and fertility.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Articles -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="display-6 fw-bold text-success mb-3">Latest Articles</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-success me-2">Farming Tips</span>
+                                <span class="blog-meta small">Dec 12, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Organic Farming: A Complete Guide for Beginners</h6>
+                            <p class="card-text small text-muted mb-3">Learn the fundamentals of organic farming, from soil preparation to natural pest control methods that promote sustainable agriculture.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">5 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-info me-2">Technology</span>
+                                <span class="blog-meta small">Dec 10, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Modern Irrigation Systems: Maximizing Water Efficiency</h6>
+                            <p class="card-text small text-muted mb-3">Discover the latest irrigation technologies including smart sprinklers, soil moisture sensors, and automated watering systems.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">7 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-warning me-2">Sustainability</span>
+                                <span class="blog-meta small">Dec 8, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Sustainable Agriculture: Building a Greener Future</h6>
+                            <p class="card-text small text-muted mb-3">Explore eco-friendly farming practices that protect the environment while maintaining productivity and profitability.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">6 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-primary me-2">Market News</span>
+                                <span class="blog-meta small">Dec 5, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Agricultural Market Trends: What to Expect in 2025</h6>
+                            <p class="card-text small text-muted mb-3">Analysis of current market trends, price forecasts, and opportunities for farmers in the upcoming year.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">8 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-success me-2">Farming Tips</span>
+                                <span class="blog-meta small">Dec 3, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Crop Rotation Strategies for Better Yields</h6>
+                            <p class="card-text small text-muted mb-3">Learn effective crop rotation techniques that improve soil health, reduce pests, and increase overall farm productivity.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">4 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
+                             alt="Article Image" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body p-3">
+                            <div class="d-flex align-items-center mb-2">
+                                <span class="badge bg-info me-2">Technology</span>
+                                <span class="blog-meta small">Dec 1, 2024</span>
+                            </div>
+                            <h6 class="card-title text-success mb-2">Drone Technology in Agriculture: A Game Changer</h6>
+                            <p class="card-text small text-muted mb-3">How drones are revolutionizing farming through aerial monitoring, crop spraying, and precision agriculture applications.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">6 min read</small>
+                                <a href="#" class="btn btn-outline-success btn-sm">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-success btn-lg">Load More Articles</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-3">Stay Updated with Latest Agricultural News</h3>
+                    <p class="mb-0">Subscribe to our newsletter and get the latest farming tips, market updates, and expert advice delivered to your inbox.</p>
+                </div>
+                <div class="col-lg-6">
+                    <form class="d-flex gap-2">
+                        <input type="email" class="form-control" placeholder="Enter your email address">
+                        <button class="btn btn-light" type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold text-success mb-4">Have a Question or Topic Suggestion?</h2>
+            <p class="lead mb-4">We'd love to hear from you! Share your ideas for future articles or ask our experts about specific farming topics.</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="contact.html" class="btn btn-success btn-lg">Contact Us</a>
+                <a href="knowledge.html" class="btn btn-outline-success btn-lg">Browse Knowledge Hub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-tree-fill me-2"></i>Bhartiya Krishi Seva
+                    </h5>
+                    <p class="text-muted">Your trusted partner in modern farming, providing comprehensive agricultural solutions and support.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-success"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-linkedin fs-4"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="products.html" class="text-muted text-decoration-none">Products</a></li>
+                        <li><a href="knowledge.html" class="text-muted text-decoration-none">Knowledge Hub</a></li>
+                        <li><a href="blog.html" class="text-muted text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="shop.html" class="text-muted text-decoration-none">Shop</a></li>
+                        <li><a href="gallery.html" class="text-muted text-decoration-none">Gallery</a></li>
+                        <li><a href="faq.html" class="text-muted text-decoration-none">FAQ</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-telephone me-3 text-success"></i>
+                        <span class="text-muted">+91 98765 43210</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-envelope me-3 text-success"></i>
+                        <span class="text-muted">info@bhartiyakrishi.com</span>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <i class="bi bi-geo-alt me-3 text-success mt-1"></i>
+                        <span class="text-muted">123 Agriculture Street,<br>Farming District, India 123456</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Bhartiya Krishi Seva. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

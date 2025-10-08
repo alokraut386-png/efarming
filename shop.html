@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Bhartiya Krishi Seva</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                <i class="bi bi-tree-fill me-2"></i>Bhartiya Krishi Seva
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="knowledge.html">Knowledge Hub</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="shop.html">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="faq.html">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="#" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                            <i class="bi bi-cart3 fs-5"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success" id="cart-count" style="display: none;">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="py-5 mt-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold text-success mb-3">Shop</h1>
+                    <p class="lead text-muted">High-quality agricultural products for modern farming</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter and Search -->
+    <section class="py-4 bg-white">
+        <div class="container">
+            <div class="row g-3">
+                <div class="col-lg-4">
+                    <div class="input-group">
+                        <input type="text" class="form-control" id="search-input" placeholder="Search products...">
+                        <button class="btn btn-success" type="button">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <select class="form-select" id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="seeds">Seeds & Saplings</option>
+                        <option value="tools">Tools & Equipment</option>
+                        <option value="fertilizers">Fertilizers</option>
+                        <option value="livestock">Livestock</option>
+                    </select>
+                </div>
+                <div class="col-lg-3">
+                    <select class="form-select" id="price-filter">
+                        <option value="">All Prices</option>
+                        <option value="0-500">Under ₹500</option>
+                        <option value="500-1000">₹500 - ₹1,000</option>
+                        <option value="1000-5000">₹1,000 - ₹5,000</option>
+                        <option value="5000+">Above ₹5,000</option>
+                    </select>
+                </div>
+                <div class="col-lg-2">
+                    <button class="btn btn-outline-success w-100" id="clear-filters">Clear Filters</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4" id="products-grid">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="seeds" data-price="450">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Premium Rice Seeds" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Premium Rice Seeds</h6>
+                            <p class="card-text small text-muted">High-yield, disease-resistant rice seeds for optimal harvest.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹450/kg</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.8)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="rice-seeds" 
+                                    data-product-name="Premium Rice Seeds" 
+                                    data-product-price="450" 
+                                    data-product-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="tools" data-price="2500">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Drip Irrigation Kit" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Drip Irrigation Kit</h6>
+                            <p class="card-text small text-muted">Complete drip irrigation system for efficient water management.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹2,500</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.9)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="drip-kit" 
+                                    data-product-name="Drip Irrigation Kit" 
+                                    data-product-price="2500" 
+                                    data-product-image="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="fertilizers" data-price="180">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Organic Compost" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Organic Compost</h6>
+                            <p class="card-text small text-muted">Nutrient-rich organic compost for healthy soil and plants.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹180/bag</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-half text-warning"></i>
+                                    <small class="text-muted ms-1">(4.7)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="compost" 
+                                    data-product-name="Organic Compost" 
+                                    data-product-price="180" 
+                                    data-product-image="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="livestock" data-price="320">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Cattle Feed" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Cattle Feed</h6>
+                            <p class="card-text small text-muted">Nutritionally balanced feed for healthy livestock growth.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹320/bag</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.8)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="cattle-feed" 
+                                    data-product-name="Cattle Feed" 
+                                    data-product-price="320" 
+                                    data-product-image="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="seeds" data-price="380">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Wheat Seeds" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Wheat Seeds</h6>
+                            <p class="card-text small text-muted">High-quality wheat seeds for winter cultivation.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹380/kg</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star text-warning"></i>
+                                    <small class="text-muted ms-1">(4.5)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="wheat-seeds" 
+                                    data-product-name="Wheat Seeds" 
+                                    data-product-price="380" 
+                                    data-product-image="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="tools" data-price="1500">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Hand Tools Set" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Hand Tools Set</h6>
+                            <p class="card-text small text-muted">Complete set of essential hand tools for farming.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹1,500</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star text-warning"></i>
+                                    <small class="text-muted ms-1">(4.3)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="hand-tools" 
+                                    data-product-name="Hand Tools Set" 
+                                    data-product-price="1500" 
+                                    data-product-image="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="fertilizers" data-price="250">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="NPK Fertilizer" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">NPK Fertilizer</h6>
+                            <p class="card-text small text-muted">Balanced NPK fertilizer for optimal plant growth.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹250/kg</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <small class="text-muted ms-1">(4.9)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="npk-fertilizer" 
+                                    data-product-name="NPK Fertilizer" 
+                                    data-product-price="250" 
+                                    data-product-image="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-lg-3 col-md-6 product-card" data-category="livestock" data-price="450">
+                    <div class="card border-0 shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                             alt="Poultry Feed" class="card-img-top" style="height: 200px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h6 class="card-title text-success">Poultry Feed</h6>
+                            <p class="card-text small text-muted">High-protein feed for healthy poultry growth.</p>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">₹450/bag</span>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    <i class="bi bi-star text-warning"></i>
+                                    <small class="text-muted ms-1">(4.6)</small>
+                                </div>
+                            </div>
+                            <button class="btn btn-success w-100 add-to-cart" 
+                                    data-product-id="poultry-feed" 
+                                    data-product-name="Poultry Feed" 
+                                    data-product-price="450" 
+                                    data-product-image="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title">Shopping Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cart-items">
+                <p class="text-muted text-center">Your cart is empty</p>
+            </div>
+            <div class="cart-total" id="cart-total-section" style="display: none;">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h6 class="mb-0">Total:</h6>
+                    <h6 class="mb-0 text-success" id="cart-total">₹0.00</h6>
+                </div>
+                <button class="btn btn-success w-100" id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold mb-4">Need Help Choosing Products?</h2>
+            <p class="lead mb-4">Our agricultural experts are here to help you select the right products for your farming needs.</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="contact.html" class="btn btn-light btn-lg">Get Expert Advice</a>
+                <a href="knowledge.html" class="btn btn-outline-light btn-lg">Browse Knowledge Hub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-tree-fill me-2"></i>Bhartiya Krishi Seva
+                    </h5>
+                    <p class="text-muted">Your trusted partner in modern farming, providing comprehensive agricultural solutions and support.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-success"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-success"><i class="bi bi-linkedin fs-4"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="products.html" class="text-muted text-decoration-none">Products</a></li>
+                        <li><a href="knowledge.html" class="text-muted text-decoration-none">Knowledge Hub</a></li>
+                        <li><a href="blog.html" class="text-muted text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="shop.html" class="text-muted text-decoration-none">Shop</a></li>
+                        <li><a href="gallery.html" class="text-muted text-decoration-none">Gallery</a></li>
+                        <li><a href="faq.html" class="text-muted text-decoration-none">FAQ</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-telephone me-3 text-success"></i>
+                        <span class="text-muted">+91 98765 43210</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="bi bi-envelope me-3 text-success"></i>
+                        <span class="text-muted">info@bhartiyakrishi.com</span>
+                    </div>
+                    <div class="d-flex align-items-start">
+                        <i class="bi bi-geo-alt me-3 text-success mt-1"></i>
+                        <span class="text-muted">123 Agriculture Street,<br>Farming District, India 123456</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2024 Bhartiya Krishi Seva. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-muted text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-muted text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
